@@ -1,0 +1,7 @@
+// wissfort.wisslabx.com en Cloudflare Workers (solo archivos estáticos). Publicar: pnpm build && npx wrangler deploy
+{
+  "name": "wissfort",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "dist", "html_handling": "drop-trailing-slash", "not_found_handling": "none" },
+  "routes": [{ "pattern": "wissfort.wisslabx.com", "custom_domain": true }]
+}
